@@ -3,6 +3,8 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
+import { Image } from 'astro:assets';
+import peteImage from '../assets/pete_speaking.jpeg';
 ---
 
 <Layout title="Pete McPherson - Entrepreneur & Productivity Expert" description="Welcome to Pete McPherson's portfolio. Discover insights on productivity, business, and personal growth through his weekly newsletter.">
@@ -70,11 +72,13 @@ import NewsletterForm from '../components/NewsletterForm.astro';
             <!-- Hero Image -->
             <div class="flex justify-center lg:justify-end">
               <div class="relative">
-                <img 
-                  src="/pete_speaking.jpeg" 
+                <Image 
+                  src={peteImage}
                   alt="Pete McPherson speaking" 
                   class="w-full max-w-lg rounded-2xl shadow-2xl"
                   style="min-height: 500px; object-fit: cover;"
+                  width={800}
+                  height={935}
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
               </div>
