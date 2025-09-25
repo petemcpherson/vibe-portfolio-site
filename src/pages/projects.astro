@@ -1,0 +1,84 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+---
+
+<Layout title="Projects - Pete McPherson's Portfolio" description="Explore Pete McPherson's projects, including his newsletter, speaking engagements, and other entrepreneurial ventures.">
+  <div class="min-h-screen flex flex-col">
+    <Header currentPage="projects" />
+    
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="py-20">
+        <div class="max-content mx-auto px-6">
+          <div class="max-w-3xl">
+            <h1 class="font-khand text-4xl md:text-5xl mb-6 text-black">
+              My Projects
+            </h1>
+            <p class="font-switzer text-xl text-gray-700 leading-relaxed">
+              [PLACEHOLDER: Brief introduction to Pete's projects and work. 
+              This should set the context for what visitors will see below.]
+            </p>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Projects Grid -->
+      <section class="py-12">
+        <div class="max-content mx-auto px-6">
+          <div class="grid md:grid-cols-2 gap-8">
+            <ProjectCard 
+              title="Weekly Newsletter"
+              description="[PLACEHOLDER: Description of Pete's newsletter - what topics it covers, how often it's sent, what value it provides to subscribers. Include subscriber count if available.]"
+              projectUrl="#"
+            />
+            
+            <ProjectCard 
+              title="Productivity Masterclass"
+              description="[PLACEHOLDER: Description of Pete's productivity course or masterclass - what it teaches, who it's for, key outcomes or results achieved by participants.]"
+              projectUrl="#"
+            />
+            
+            <ProjectCard 
+              title="Speaking Engagements"
+              description="[PLACEHOLDER: Information about Pete's speaking work - types of events, topics covered, notable venues or conferences where he's spoken.]"
+              projectUrl="#"
+            />
+            
+            <ProjectCard 
+              title="Business Consulting"
+              description="[PLACEHOLDER: Description of Pete's consulting services - what types of businesses he works with, what problems he solves, his approach to consulting.]"
+              projectUrl="#"
+            />
+            
+            <ProjectCard 
+              title="Book Project"
+              description="[PLACEHOLDER: Information about Pete's book or upcoming book - title, topic, release timeline, or current status if it's in progress.]"
+              projectUrl="#"
+            />
+            
+            <ProjectCard 
+              title="Podcast Appearances"
+              description="[PLACEHOLDER: Notable podcast appearances or interviews Pete has done - key shows, topics discussed, or notable quotes or insights shared.]"
+              projectUrl="#"
+            />
+          </div>
+        </div>
+      </section>
+      
+      <!-- Newsletter CTA -->
+      <section class="py-16 bg-gray-50">
+        <div class="max-content mx-auto px-6">
+          <div class="max-w-2xl mx-auto">
+            <NewsletterForm variant="secondary" />
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <Footer />
+  </div>
+</Layout>

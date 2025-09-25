@@ -1,0 +1,70 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<Layout title="Pete McPherson - Entrepreneur & Productivity Expert" description="Welcome to Pete McPherson's portfolio. Discover insights on productivity, business, and personal growth through his weekly newsletter.">
+  <div class="min-h-screen flex flex-col">
+    <Header currentPage="home" />
+    
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="bg-black text-white py-20">
+        <div class="max-content mx-auto px-6">
+          <div class="max-w-3xl">
+            <h1 class="font-khand text-5xl md:text-6xl mb-6 leading-tight">
+              Pete McPherson
+            </h1>
+            <p class="font-switzer text-xl md:text-2xl mb-8 text-gray-300 leading-relaxed">
+              Entrepreneur, productivity expert, and founder helping ambitious people build better systems for success.
+            </p>
+            
+            <!-- Newsletter CTA -->
+            <div class="mb-12">
+              <NewsletterForm variant="primary" />
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Secondary Section -->
+      <section class="py-20">
+        <div class="max-content mx-auto px-6">
+          <div class="max-w-3xl">
+            <h2 class="font-khand text-3xl mb-6 text-black">
+              About My Work
+            </h2>
+            <p class="font-switzer text-lg text-gray-700 mb-8 leading-relaxed">
+              [PLACEHOLDER: Brief introduction about Pete's background, expertise, and current focus. 
+              This should highlight his entrepreneurial journey, productivity insights, and what makes him unique. 
+              Keep it concise but compelling - around 2-3 sentences.]
+            </p>
+            <p class="font-switzer text-lg text-gray-700 mb-8 leading-relaxed">
+              [PLACEHOLDER: Additional context about his mission, values, or approach to helping others. 
+              This could mention his newsletter, speaking engagements, or specific areas of expertise.]
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a 
+                href="/projects" 
+                class="inline-flex items-center justify-center bg-violent-red text-white font-khand font-bold py-4 px-8 rounded hover:bg-red-700 transition-colors uppercase tracking-wide"
+              >
+                View My Projects
+              </a>
+              <a 
+                href="/about" 
+                class="inline-flex items-center justify-center border-2 border-black text-black font-khand font-bold py-4 px-8 rounded hover:bg-black hover:text-white transition-colors uppercase tracking-wide"
+              >
+                Learn More About Me
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <Footer />
+  </div>
+</Layout>

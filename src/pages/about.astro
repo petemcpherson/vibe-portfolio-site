@@ -1,0 +1,89 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<Layout title="About Pete McPherson - Entrepreneur & Productivity Expert" description="Learn about Pete McPherson's journey as an entrepreneur, his expertise in productivity and business systems, and his mission to help others succeed.">
+  <div class="min-h-screen flex flex-col">
+    <Header currentPage="about" />
+    
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="py-20">
+        <div class="max-content mx-auto px-6">
+          <div class="max-w-3xl">
+            <h1 class="font-khand text-4xl md:text-5xl mb-6 text-black">
+              About Pete
+            </h1>
+            <p class="font-switzer text-xl text-gray-700 leading-relaxed">
+              [PLACEHOLDER: Compelling opening paragraph that introduces Pete and his story. 
+              This should be engaging and give visitors a sense of who he is and what drives him.]
+            </p>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Main Content -->
+      <section class="py-12">
+        <div class="max-content mx-auto px-6">
+          <div class="max-w-3xl space-y-8">
+            <div>
+              <h2 class="font-khand text-2xl mb-4 text-black">
+                My Story
+              </h2>
+              <p class="font-switzer text-lg text-gray-700 leading-relaxed">
+                [PLACEHOLDER: Pete's background story - where he came from, key turning points in his career, 
+                major challenges overcome, and what led him to where he is today. This should be personal and relatable.]
+              </p>
+            </div>
+            
+            <div>
+              <h2 class="font-khand text-2xl mb-4 text-black">
+                What I Do
+              </h2>
+              <p class="font-switzer text-lg text-gray-700 leading-relaxed">
+                [PLACEHOLDER: Current work and focus areas. This could include his newsletter, speaking engagements, 
+                consulting work, or any current projects. Be specific about how he helps others.]
+              </p>
+            </div>
+            
+            <div>
+              <h2 class="font-khand text-2xl mb-4 text-black">
+                My Approach
+              </h2>
+              <p class="font-switzer text-lg text-gray-700 leading-relaxed">
+                [PLACEHOLDER: Pete's philosophy, methodology, or unique approach to productivity, business, or personal development. 
+                What makes his perspective different or valuable?]
+              </p>
+            </div>
+            
+            <div>
+              <h2 class="font-khand text-2xl mb-4 text-black">
+                Key Accomplishments
+              </h2>
+              <ul class="font-switzer text-lg text-gray-700 space-y-2">
+                <li>• [PLACEHOLDER: Major achievement or milestone 1]</li>
+                <li>• [PLACEHOLDER: Major achievement or milestone 2]</li>
+                <li>• [PLACEHOLDER: Major achievement or milestone 3]</li>
+                <li>• [PLACEHOLDER: Major achievement or milestone 4]</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Newsletter CTA -->
+      <section class="py-16 bg-gray-50">
+        <div class="max-content mx-auto px-6">
+          <div class="max-w-2xl mx-auto">
+            <NewsletterForm variant="secondary" />
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <Footer />
+  </div>
+</Layout>

@@ -1,0 +1,28 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import url('https://api.fontshare.com/v2/css?f[]=switzer@400&f[]=khand@700&display=swap');
+
+html {
+  font-family: 'Switzer', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Khand', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+body {
+  @apply bg-white text-black;
+}
+
+/* Custom utilities */
+.max-content {
+  max-width: 960px;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+}
